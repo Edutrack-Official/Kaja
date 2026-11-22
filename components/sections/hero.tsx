@@ -233,13 +233,13 @@ export function Hero() {
           </p>
 
           <h1 className="display mt-6 text-[clamp(2.7rem,6.6vw,6.3rem)]">
-            <span className="block overflow-hidden pb-[0.08em]">
+            <span className="-my-[0.16em] block overflow-hidden py-[0.16em]">
               <span className="line-up" style={d(0.05)}>Precision,</span>
             </span>
-            <span className="block overflow-hidden pb-[0.08em]">
+            <span className="-my-[0.16em] block overflow-hidden py-[0.16em]">
               <span className="line-up" style={d(0.15)}><span className="steel-text">cast in</span></span>
             </span>
-            <span className="block overflow-hidden pb-[0.1em]">
+            <span className="-my-[0.16em] block overflow-hidden py-[0.16em]">
               <span className="line-up" style={d(0.25)}><span className="molten-text">aluminium.</span></span>
             </span>
           </h1>

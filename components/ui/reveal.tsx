@@ -34,11 +34,11 @@ export function Words({ text, hot = [], className, delay = 0 }: { text: string; 
       transition={{ staggerChildren: 0.06, delayChildren: delay }}
     >
       {words.map((w, i) => (
-        <span key={i} className="inline-block overflow-hidden pb-[0.12em] -mb-[0.12em] align-bottom">
+        <span key={i} className="-my-[0.18em] inline-block overflow-hidden py-[0.18em] align-bottom">
           <motion.span
             className={`inline-block ${hot.includes(w.replace(/[.,]/g, "")) ? "molten-text" : ""}`}
             variants={{
-              hidden: { y: "110%", rotate: 4 },
+              hidden: { y: "135%", rotate: 4 },
               show: { y: 0, rotate: 0, transition: { duration: 1, ease: EASE } },
             }}
           >

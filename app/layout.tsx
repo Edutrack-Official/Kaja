@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { JetBrains_Mono, Manrope, Unbounded } from "next/font/google";
+import localFont from "next/font/local";
 import { Providers } from "@/components/providers";
 import { Navbar } from "@/components/navbar";
 import { ScrollProgress } from "@/components/scroll-progress";
@@ -10,9 +10,10 @@ import { Footer } from "@/components/sections/footer";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const unbounded = Unbounded({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-unbounded", display: "swap" });
-const manrope = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-manrope", display: "swap" });
-const jetbrains = JetBrains_Mono({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-jetbrains", display: "swap" });
+// Fonts are bundled with the site (no build-time download from Google Fonts).
+const unbounded = localFont({ src: "./fonts/unbounded-latin-wght-normal.woff2", weight: "200 900", variable: "--font-unbounded", display: "swap", fallback: ["Arial Black", "sans-serif"] });
+const manrope = localFont({ src: "./fonts/manrope-latin-wght-normal.woff2", weight: "200 800", variable: "--font-manrope", display: "swap", fallback: ["system-ui", "sans-serif"] });
+const jetbrains = localFont({ src: "./fonts/jetbrains-mono-latin-wght-normal.woff2", weight: "100 800", variable: "--font-jetbrains", display: "swap", fallback: ["ui-monospace", "monospace"] });
 
 const title = `${site.name} — Aluminium Die Casting Manufacturer, Coimbatore`;
 
