@@ -1,4 +1,5 @@
 import { Logo } from "@/components/ui/logo";
+import { FooterMark } from "@/components/ui/footer-mark";
 import { navLinks, site } from "@/lib/site";
 
 export function Footer() {
@@ -50,13 +51,8 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Giant wordmark that fills with molten metal on hover */}
-      <div className="group relative mt-16 select-none overflow-hidden" aria-hidden>
-        <p className="display whitespace-nowrap text-center text-[26vw] leading-[0.8] text-white/[0.035]">KAJA</p>
-        <p className="display molten-text absolute inset-0 whitespace-nowrap text-center text-[26vw] leading-[0.8] [clip-path:inset(100%_0_0_0)] transition-[clip-path] duration-[1.4s] ease-out-expo group-hover:[clip-path:inset(0_0_0_0)]">
-          KAJA
-        </p>
-      </div>
+      {/* Giant wordmark that fills with molten metal as it scrolls into view */}
+      <FooterMark />
 
       <div className="wrap mt-8 flex flex-wrap justify-between gap-3 text-xs">
         <p>
