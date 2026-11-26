@@ -186,7 +186,7 @@ export function Process() {
           </div>
 
           {/* Machine */}
-          <div className="relative flex h-full min-h-0 items-center overflow-visible">
+          <div className="relative flex h-full min-h-0 items-center overflow-hidden lg:overflow-visible">
             <motion.div className="h-full w-full" style={narrow ? { x: camX, scale: 1.7 } : undefined}>
             <svg ref={svg} viewBox="20 90 800 370" className="h-full max-h-[min(36rem,56svh)] w-full overflow-visible lg:max-h-[40rem]" preserveAspectRatio="xMidYMid meet" aria-hidden>
               <defs>
@@ -365,7 +365,7 @@ export function Process() {
           </div>
 
           {/* Phone caption */}
-          <div className="min-h-[8.5rem] lg:hidden">
+          <div className="relative z-10 min-h-[8.5rem] pt-3 lg:hidden">
             <AnimatePresence mode="wait">
               <motion.div key={step} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.35, ease: EASE }}>
                 <p className="display text-2xl">

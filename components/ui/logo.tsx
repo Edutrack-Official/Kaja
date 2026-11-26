@@ -1,15 +1,15 @@
 import { cn } from "@/lib/utils";
 
-/** The client's own logo artwork; white version for dark backgrounds. */
-export function Logo({ className, tone = "white" }: { className?: string; tone?: "white" | "color" }) {
+/** The client's logo exactly as supplied (original colours), on its own white card so it reads on dark backgrounds. */
+export function Logo({ className }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={tone === "white" ? "/img/logo-white.png" : "/img/logo-color.png"}
-      alt="Kaja Precisions & Die Casting"
-      width={900}
-      height={487}
-      className={cn("h-11 w-auto", className)}
+      src="/img/logo.png"
+      alt="Kaja Precisions & Die Casting — an ISO 9001:2015 certified company"
+      width={1000}
+      height={668}
+      className={cn("h-14 w-auto rounded-xl bg-white shadow-[0_10px_30px_-12px_rgb(0_0_0/0.6)]", className)}
     />
   );
 }

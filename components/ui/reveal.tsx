@@ -65,7 +65,8 @@ export function Kicker({ children, dark = true, className = "" }: { children: Re
 }
 
 /** Counts up from zero when scrolled into view. */
-export function Counter({ to, decimals = 0, duration = 2 }: { to: number; decimals?: number; duration?: number }) {
+export function Counter({ to, decimals = 0, duration = 2, after = 0 }: { to: number; decimals?: number; duration?: number; after?: number }) {
+  // `after`: earliest start, in seconds since page load (e.g. to wait for the intro).
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -40px 0px" });
   useEffect(() => {
@@ -73,10 +74,11 @@ export function Counter({ to, decimals = 0, duration = 2 }: { to: number; decima
     const el = ref.current;
     const c = animate(0, to, {
       duration,
+      delay: Math.max(0, after - performance.now() / 1000),
       ease: [0.16, 1, 0.3, 1],
       onUpdate: (v) => (el.textContent = v.toLocaleString("en-IN", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })),
     });
     return () => c.stop();
-  }, [inView, to, decimals, duration]);
+  }, [inView, to, decimals, duration, after]);
   return <span ref={ref}>{(0).toFixed(decimals)}</span>;
 }

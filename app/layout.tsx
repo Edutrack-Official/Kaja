@@ -23,7 +23,8 @@ export const metadata: Metadata = {
   description: site.description,
   keywords: [
     "aluminium die casting Coimbatore",
-    "pressure die casting manufacturer",
+    "high pressure die casting manufacturer",
+    "sand casting Coimbatore",
     "gravity die casting Coimbatore",
     "PDC components supplier Tamil Nadu",
     "GDC components manufacturer",
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     "ADC12 LM6 LM24 die casting",
     "ISO 9001:2015 die casting company",
   ],
-  openGraph: { title, description: site.description, url: site.url, siteName: site.name, locale: "en_IN", type: "website", images: ["/img/logo-color.png"] },
+  openGraph: { title, description: site.description, url: site.url, siteName: site.name, locale: "en_IN", type: "website", images: ["/img/logo.png"] },
   icons: { icon: "/icon.svg" },
 };
 
@@ -46,11 +47,12 @@ const jsonLd = {
   name: site.name,
   description: site.description,
   url: site.url,
-  logo: `${site.url}/img/logo-color.png`,
+  logo: `${site.url}/img/logo.png`,
   email: site.email,
   telephone: site.phones.map((p) => p.tel),
   foundingDate: String(site.founded),
-  founder: { "@type": "Person", name: site.proprietor },
+  founder: { "@type": "Person", name: site.founder },
+  employee: { "@type": "Person", name: site.proprietor, jobTitle: "Proprietor" },
   taxID: site.gst,
   address: {
     "@type": "PostalAddress",

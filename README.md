@@ -16,6 +16,7 @@ Content is taken from the client's own material: company brochure, ISO 9001:2015
 
 ## Please verify with the client
 
+- **Founder / proprietor** — Founder Kaliappan Arusamy, Proprietor Yogeshwaran Kaliyappan (spellings as given; confirm).
 - **Domain** — `site.url` is set to `https://kajaprecisions.in` (placeholder for metadata only).
 - **WhatsApp** — the quote form and WhatsApp buttons use 97882 88374.
 - **Customer logos** — confirm permission to display V-Guard, Rabwin, Penta, Audhe, ADC, Chain Tools, G Plast, SAEW and Sri Ayyappan Die Casting.

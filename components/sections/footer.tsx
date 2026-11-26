@@ -8,7 +8,7 @@ export function Footer() {
       <div className="wrap">
         <div className="grid gap-12 border-t border-white/10 pt-14 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <Logo className="h-14" />
+            <Logo className="h-24" />
             <p className="mt-6 max-w-sm text-sm leading-relaxed">{site.description}</p>
           </div>
           <div>
@@ -56,7 +56,7 @@ export function Footer() {
 
       <div className="wrap mt-8 flex flex-wrap justify-between gap-3 text-xs">
         <p>
-          © {new Date().getFullYear()} {site.name} · Proprietor {site.proprietor}
+          © {new Date().getFullYear()} {site.name} · Founder {site.founder} · Proprietor {site.proprietor}
         </p>
         <p>
           GSTIN {site.gst} · {site.iso.standard} · Cert. {site.iso.number}

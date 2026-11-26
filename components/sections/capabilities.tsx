@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Check } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
 import { EASE, Kicker, Reveal, Words } from "@/components/ui/reveal";
 import { Tilt } from "@/components/ui/tilt";
 import { capabilities } from "@/lib/site";
@@ -50,17 +50,7 @@ export function Capabilities() {
                     <span className={`mono text-[0.62rem] ${i < 2 ? "text-white/40" : "text-text-muted/60"}`}>0{i + 1}</span>
                   </div>
 
-                  <div className="relative mx-auto my-6 h-40 w-full sm:h-44">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={c.img}
-                      alt=""
-                      loading="lazy"
-                      className="h-full w-full object-contain drop-shadow-[0_25px_25px_rgb(5_7_42/0.35)] transition-transform duration-700 ease-out-expo group-hover:-translate-y-3 group-hover:scale-110 group-hover:-rotate-6"
-                    />
-                  </div>
-
-                  <h3 className={`display relative text-2xl ${i < 2 ? "" : "text-navy"}`}>{c.title}</h3>
+                  <h3 className={`display relative mt-10 text-2xl ${i < 2 ? "" : "text-navy"}`}>{c.title}</h3>
                   <p className={`relative mt-3 leading-relaxed ${i < 2 ? "text-on-dark-muted" : "text-text-muted"}`}>{c.body}</p>
                   <ul className="relative mt-6 grid gap-2 pt-5 text-sm font-semibold">
                     <span aria-hidden className={`absolute inset-x-0 top-0 h-px ${i < 2 ? "bg-white/10" : "bg-navy/10"}`} />
@@ -75,6 +65,24 @@ export function Capabilities() {
               </Tilt>
             </motion.div>
           ))}
+          <motion.a
+            href="#quote"
+            initial={{ opacity: 0, y: 60 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -60px 0px" }}
+            transition={{ duration: 1, delay: 0.2, ease: EASE }}
+            className="group relative flex min-h-[18rem] flex-col justify-between overflow-hidden rounded-[26px] bg-molten p-7 text-white shadow-[0_30px_60px_-30px_rgb(255_90_31/0.8)] sm:p-8"
+          >
+            <span aria-hidden className="absolute inset-0 -translate-x-full bg-gradient-to-r from-molten-2 to-molten transition-transform duration-700 ease-out-expo group-hover:translate-x-0" />
+            <span className="mono relative text-[0.62rem] text-white/75">Start a project</span>
+            <div className="relative">
+              <p className="display text-2xl">Have a drawing or a sample part?</p>
+              <p className="mt-3 text-white/85">Send it over — we&apos;ll recommend the process and alloy, and quote the tooling and the part.</p>
+              <span className="mt-6 inline-flex items-center gap-2 font-bold">
+                Request a quote <ArrowUpRight className="h-5 w-5 transition-transform duration-500 group-hover:rotate-45" aria-hidden />
+              </span>
+            </div>
+          </motion.a>
         </div>
       </div>
     </section>

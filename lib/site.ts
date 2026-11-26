@@ -10,9 +10,10 @@ export const site = {
   url: "https://kajaprecisions.in",
   tagline: "Aluminium pressure & gravity die casting, tooling and machining",
   description:
-    "ISO 9001:2015 certified aluminium die-casting manufacturer in Coimbatore. Pressure die casting (PDC) up to 250 T, gravity die casting (GDC), sand & CO₂ casting, PDC/GDC tooling and in-house machining.",
+    "ISO 9001:2015 certified aluminium die-casting manufacturer in Coimbatore. High pressure die casting (HPDC) up to 250 T, gravity die casting and sand casting, PDC/GDC tooling and in-house machining.",
   founded: 2022,
-  proprietor: "Yogeshwaran Kaliappan",
+  founder: "Kaliappan Arusamy",
+  proprietor: "Yogeshwaran Kaliyappan",
   phones: [
     { label: "+91 97882 88374", tel: "+919788288374" },
     { label: "+91 82487 36607", tel: "+918248736607" },
@@ -98,26 +99,16 @@ export const capabilities = [
   {
     id: "pdc",
     code: "PDC",
-    title: "Pressure die casting",
+    title: "High pressure die casting",
     body: "High-pressure cold-chamber casting for thin-walled, detailed parts in volume — covers, housings, brackets and flanges with crisp detail and smooth as-cast finish.",
     points: ["120 T & 250 T machines", "Shot weights up to 3.69 kg", "Complete jobs: tool to inspection"],
-    img: "/img/parts/motor-cover.webp",
   },
   {
     id: "gdc",
     code: "GDC",
-    title: "Gravity die casting",
-    body: "Permanent steel moulds filled by gravity for thicker, pressure-tight and heat-treatable parts — valve bodies, pump housings, fittings and air-cooler heads.",
-    points: ["Sound, low-porosity sections", "Heat-treatable alloys like LM25", "Ideal for pressure-tight parts"],
-    img: "/img/parts/grease-pump.webp",
-  },
-  {
-    id: "sand",
-    code: "SND",
-    title: "Sand & CO₂ casting",
-    body: "CO₂ moulds and sand casting for prototypes, larger parts and low volumes where a permanent die doesn't pay back yet.",
-    points: ["Prototype to low volume", "Larger, heavier sections", "Shell moulded cores"],
-    img: "/img/parts/steering-cover.webp",
+    title: "Gravity die casting and sand casting",
+    body: "Permanent steel moulds filled by gravity for thicker, pressure-tight and heat-treatable parts — plus CO₂ and sand moulds for prototypes, larger sections and low volumes.",
+    points: ["Sound, low-porosity sections", "Heat-treatable alloys like LM25", "CO₂ / sand moulds & shell cores"],
   },
   {
     id: "tool",
@@ -125,7 +116,6 @@ export const capabilities = [
     title: "Tooling & dies",
     body: "We design and build PDC and GDC dies, shell moulded patterns and core boxes — so the tool, the process and the part are owned by one team.",
     points: ["PDC & GDC dies", "Patterns & core boxes", "Die maintenance & spares"],
-    img: "/img/parts/gear-shot.webp",
   },
   {
     id: "mach",
@@ -133,7 +123,6 @@ export const capabilities = [
     title: "Machining",
     body: "Turning, facing, drilling, tapping and milling of our own castings, delivered as finished components.",
     points: ["Lathes & DRO milling", "Bores, threads & faces", "Ready-to-assemble parts"],
-    img: "/img/parts/bearing-shell.webp",
   },
   {
     id: "supply",
@@ -141,7 +130,6 @@ export const capabilities = [
     title: "Alloys & castings supply",
     body: "Need material or a related process? We also supply aluminium alloy ingots, sand castings and iron castings through our network.",
     points: ["Aluminium alloy ingots", "Aluminium sand castings", "Iron castings"],
-    img: "/img/parts/pulley.webp",
   },
 ];
 
@@ -168,15 +156,6 @@ export const parts: Part[] = [
   { img: "/img/parts/wa26.webp", name: "Lever arm", process: "GDC", use: "Mechanisms" },
   { img: "/img/parts/arm.webp", name: "Clamp arm", process: "PDC", use: "Fixtures" },
   { img: "/img/parts/wa33.webp", name: "Flange disc", process: "PDC", use: "Motors" },
-];
-
-/** Hero turntable: the most photogenic parts. */
-export const heroParts = [
-  { img: "/img/parts/bearing-shell.webp", name: "Bearing shell", process: "Gravity die cast", alloy: "Machined bore" },
-  { img: "/img/parts/motor-cover.webp", name: "Motor end cover", process: "Pressure die cast", alloy: "Thin-wall ribs" },
-  { img: "/img/parts/grease-pump.webp", name: "Grease pump body", process: "Gravity die cast", alloy: "Pressure tight" },
-  { img: "/img/parts/cover-plate.webp", name: "Ribbed cover plate", process: "Pressure die cast", alloy: "As-cast finish" },
-  { img: "/img/parts/wa28.webp", name: "Perforated ring", process: "Gravity die cast", alloy: "Machined" },
 ];
 
 /** Same part straight off the machine, and after trimming. */
@@ -291,7 +270,7 @@ export const faqs = [
   },
   {
     q: "PDC or GDC — which is right for my part?",
-    a: "Pressure die casting suits thin walls, fine detail and high volumes. Gravity die casting suits thicker sections, pressure-tight parts and heat-treatable alloys like LM25. Send the drawing and we'll recommend the process.",
+    a: "High pressure die casting suits thin walls, fine detail and high volumes. Gravity die casting suits thicker sections, pressure-tight parts and heat-treatable alloys like LM25, and sand casting suits prototypes and larger parts. Send the drawing and we'll recommend the process.",
   },
   {
     q: "What size of parts can you cast?",

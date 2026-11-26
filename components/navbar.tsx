@@ -59,7 +59,7 @@ export function Navbar() {
             )}
           >
             <a href="#top" onClick={go("top")} className="shrink-0" aria-label="Kaja Precisions — home">
-              <Logo className="h-10 sm:h-12" />
+              <Logo className="h-12 sm:h-14" />
             </a>
             <ul className="hidden items-center gap-1 lg:flex">
               {navLinks.map((l) => (

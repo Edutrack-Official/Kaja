@@ -60,7 +60,7 @@ export function Plant() {
             </h2>
           </div>
           <Reveal delay={0.1}>
-            <p className="max-w-sm text-on-dark-muted">Two cold-chamber pressure die-casting cells, four furnaces and a dedicated trimming and machining line.</p>
+            <p className="max-w-sm text-on-dark-muted">Two cold-chamber high pressure die-casting cells, four furnaces and a dedicated trimming and machining line.</p>
           </Reveal>
         </div>
 
@@ -69,7 +69,7 @@ export function Plant() {
           <div className="absolute inset-x-[10%] bottom-0 h-1/3 rounded-full bg-molten/15 blur-[80px]" />
           <div className="relative">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/pdc-machine.webp" alt="Cold-chamber pressure die-casting machine" className="relative w-full drop-shadow-[0_40px_50px_rgb(0_0_0/0.6)]" />
+            <img src="/img/pdc-machine.webp" alt="Cold-chamber high pressure die-casting machine" className="relative w-full drop-shadow-[0_40px_50px_rgb(0_0_0/0.6)]" />
             {HOTSPOTS.map((h, n) => (
               <div key={h.title} className="absolute" style={{ left: `${h.x}%`, top: `${h.y}%` }}>
                 <button

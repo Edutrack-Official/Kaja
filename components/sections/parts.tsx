@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 const FILTERS = [
   { id: "all", label: "All parts" },
-  { id: "PDC", label: "Pressure die cast" },
+  { id: "PDC", label: "High pressure die cast" },
   { id: "GDC", label: "Gravity die cast" },
 ] as const;
 

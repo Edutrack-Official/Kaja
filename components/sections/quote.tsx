@@ -9,7 +9,7 @@ import { EASE, Kicker, Reveal, Words } from "@/components/ui/reveal";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
-const PROCESSES = ["Pressure die casting", "Gravity die casting", "Sand / CO₂ casting", "Tooling / die", "Machining only", "Not sure"];
+const PROCESSES = ["High pressure die casting", "Gravity die casting and sand casting", "Tooling / die", "Machining only", "Not sure"];
 
 type Form = { name: string; company: string; phone: string; process: string; alloy: string; qty: string; details: string };
 
