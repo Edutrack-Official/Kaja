@@ -30,7 +30,7 @@ export function Clients() {
                 alt={c.name}
                 title={c.name}
                 loading="lazy"
-                className="max-h-14 w-auto max-w-full object-contain opacity-75 grayscale transition-all duration-500 group-hover:opacity-100 group-hover:grayscale-0"
+                className={`w-auto max-w-full object-contain transition-transform duration-500 group-hover:scale-110 ${c.img.includes("sadc") ? "max-h-[4.6rem]" : "max-h-14"}`}
               />
             </motion.li>
           ))}

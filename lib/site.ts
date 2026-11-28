@@ -12,8 +12,8 @@ export const site = {
   description:
     "ISO 9001:2015 certified aluminium die-casting manufacturer in Coimbatore. High pressure die casting (HPDC) up to 250 T, gravity die casting and sand casting, PDC/GDC tooling and in-house machining.",
   founded: 2022,
-  founder: "Kaliappan Arusamy",
-  proprietor: "Yogeshwaran Kaliyappan",
+  founder: "Kaliappan Aruchamy",
+  proprietor: "Yogeshwaran Kaliappan",
   phones: [
     { label: "+91 97882 88374", tel: "+919788288374" },
     { label: "+91 82487 36607", tel: "+918248736607" },
@@ -85,7 +85,7 @@ export const steps = [
     no: "05",
     title: "Machine",
     body: "Bores, faces and threads are machined in-house so parts arrive ready to assemble, not ready for another vendor.",
-    kit: "Keval & Jamnagar lathes · Harrison DRO milling",
+    kit: "Keval lathes · Harrison DRO milling",
   },
   {
     no: "06",
@@ -136,6 +136,18 @@ export const capabilities = [
 export type Part = { img: string; name: string; process: "PDC" | "GDC"; use: string };
 
 export const parts: Part[] = [
+  { img: "/img/parts/gearbox-housing.webp", name: "Gearbox housing", process: "PDC", use: "Automotive" },
+  { img: "/img/parts/fan-housing.webp", name: "Fan cover frame", process: "PDC", use: "Electric motors" },
+  { img: "/img/parts/multiport-valve.webp", name: "Multi-port valve body", process: "GDC", use: "Fluid fittings" },
+  { img: "/img/parts/end-shield-gdc.webp", name: "Motor end shield", process: "GDC", use: "Electric motors" },
+  { img: "/img/parts/finned-covers.webp", name: "Finned motor cover", process: "PDC", use: "Electric motors" },
+  { img: "/img/parts/end-shield-painted.webp", name: "Painted end shield", process: "PDC", use: "Electric motors" },
+  { img: "/img/parts/star-cover.webp", name: "Star-rib cover", process: "GDC", use: "Appliances" },
+  { img: "/img/parts/cylinder-housing.webp", name: "Cylinder housing", process: "GDC", use: "Pumps" },
+  { img: "/img/parts/ribbed-cover.webp", name: "Ribbed round cover", process: "GDC", use: "Appliances" },
+  { img: "/img/parts/valve-body.webp", name: "Valve body", process: "PDC", use: "Pneumatics" },
+  { img: "/img/parts/embossed-cover.webp", name: "Embossed cover", process: "PDC", use: "Appliances" },
+  { img: "/img/parts/lever.webp", name: "Lever", process: "PDC", use: "Mechanisms" },
   { img: "/img/parts/bearing-shell.webp", name: "Bearing shell", process: "GDC", use: "Power transmission" },
   { img: "/img/parts/motor-cover.webp", name: "Motor end cover", process: "PDC", use: "Electric motors" },
   { img: "/img/parts/grease-pump.webp", name: "Grease pump body", process: "GDC", use: "Lubrication systems" },
@@ -148,23 +160,21 @@ export const parts: Part[] = [
   { img: "/img/parts/bracket.webp", name: "Mounting bracket", process: "GDC", use: "Automotive" },
   { img: "/img/parts/plate-10d.webp", name: "Diaphragm plate", process: "PDC", use: "Pumps" },
   { img: "/img/parts/wa25.webp", name: "Hex cap", process: "GDC", use: "Fittings" },
-  { img: "/img/parts/wa34.webp", name: "Three-spoke cover", process: "PDC", use: "Fans & blowers" },
+  { img: "/img/parts/three-spoke.webp", name: "Three-spoke cover", process: "PDC", use: "Fans & blowers" },
   { img: "/img/parts/wa27.webp", name: "Tee fitting", process: "GDC", use: "Fluid fittings" },
-  { img: "/img/parts/clamp.webp", name: "Twin clamp", process: "PDC", use: "Electrical" },
   { img: "/img/parts/steering-cover.webp", name: "Upper steering cover", process: "GDC", use: "Automotive" },
-  { img: "/img/parts/motor-flange.webp", name: "Motor flange", process: "PDC", use: "Electric motors" },
   { img: "/img/parts/wa26.webp", name: "Lever arm", process: "GDC", use: "Mechanisms" },
   { img: "/img/parts/arm.webp", name: "Clamp arm", process: "PDC", use: "Fixtures" },
-  { img: "/img/parts/wa33.webp", name: "Flange disc", process: "PDC", use: "Motors" },
 ];
 
-/** Same part straight off the machine, and after trimming. */
-export const shots = [
-  { name: "Gear housing", shot: "/img/parts/gear-shot.webp", part: "/img/parts/gear.webp", note: "4-cavity die · runner, gates & overflows removed" },
-  { name: "End cover", shot: "/img/parts/end-cover-shot.webp", part: "/img/parts/end-cover.webp", note: "Biscuit and runner trimmed on the 15 T press" },
-  { name: "Twin clamp", shot: "/img/parts/clamp-shot.webp", part: "/img/parts/clamp.webp", note: "Runner removed, edges deflashed" },
-  { name: "Clamp arm", shot: "/img/parts/arm-shot.webp", part: "/img/parts/arm.webp", note: "Overflows and flash trimmed" },
-  { name: "Diaphragm plate", shot: "/img/parts/plate-10d-shot.webp", part: "/img/parts/plate-10d.webp", note: "2-cavity shot separated and trimmed" },
+/** Finished parts showcase (client asked for finished parts only). */
+export const finished = [
+  { name: "Gearbox housing", img: "/img/parts/gearbox-housing.webp", note: "High pressure die cast · trimmed & deburred" },
+  { name: "End cover", img: "/img/parts/end-cover.webp", note: "High pressure die cast · ready to assemble" },
+  { name: "Fan cover frame", img: "/img/parts/fan-housing.webp", note: "High pressure die cast · thin-wall spokes" },
+  { name: "Multi-port valve body", img: "/img/parts/multiport-valve.webp", note: "Gravity die cast · machined ports" },
+  { name: "Gear housing", img: "/img/parts/gear.webp", note: "High pressure die cast · finished part" },
+  { name: "Diaphragm plate", img: "/img/parts/plate-10d.webp", note: "High pressure die cast · finished part" },
 ];
 
 export const shopFloor = [
@@ -178,6 +188,8 @@ export const shopFloor = [
   { img: "/img/photos/door-handle.webp", name: "Door handle", process: "PDC" },
   { img: "/img/photos/saew.webp", name: "Valve housing", process: "GDC" },
   { img: "/img/photos/rocker-arm.webp", name: "Rocker arm", process: "PDC" },
+  { img: "/img/photos/end-shield-pair.webp", name: "Motor end shield — as cast & machined", process: "PDC" },
+  { img: "/img/photos/bearing-cover.webp", name: "Bearing end cover", process: "GDC" },
 ];
 
 export const machines = {
@@ -218,7 +230,7 @@ export const furnaces = [
 
 export const facilities = {
   casting: ["PDC machine — 250 T (Technocrats)", "PDC machine — 120 T (Technocrats)", "Electric furnaces — 300 kg & 200 kg", "Oil-fired furnaces — 150 kg & 75 kg", "Trimming press — 15 T", "Bandsaw machine", "Grinding machine"],
-  machining: ["Lathe machines (Keval & Jamnagar)", "DRO milling machine (Harrison)"],
+  machining: ["Lathe machines (Keval)", "DRO milling machine (Harrison)"],
 };
 
 /** Grades from the client's list, with the standard family each belongs to. */
@@ -239,14 +251,14 @@ export const alloys = [
 ];
 
 export const clients = [
+  { name: "G Plast", img: "/img/clients/gplast.webp" },
+  { name: "Rabwin Jainidhi", img: "/img/clients/rabwin.webp" },
+  { name: "Chain Tools", img: "/img/clients/chain-tools.webp" },
   { name: "V-Guard", img: "/img/clients/vguard.webp" },
-  { name: "Rabwin", img: "/img/clients/rabwin.webp" },
-  { name: "Penta", img: "/img/clients/penta.webp" },
   { name: "Audhe", img: "/img/clients/audhe.webp" },
   { name: "ADC", img: "/img/clients/adc.webp" },
-  { name: "Chain Tools", img: "/img/clients/chain-tools.webp" },
-  { name: "G Plast", img: "/img/clients/gplast.webp" },
   { name: "Sri Andal Engineering Works", img: "/img/clients/saew.webp" },
+  { name: "Penta", img: "/img/clients/penta.webp" },
   { name: "Sri Ayyappan Die Casting", img: "/img/clients/sadc.webp" },
 ];
 
