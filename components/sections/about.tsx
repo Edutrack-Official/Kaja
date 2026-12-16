@@ -63,8 +63,8 @@ export function About() {
           </div>
           <Reveal delay={0.1}>
             <p className="text-lg leading-relaxed text-text-muted">
-              Kaja Precisions &amp; Die Casting manufactures aluminium alloy castings and machined components for motor, pump, appliance and automotive
-              manufacturers across South India.
+              Kaja Precisions &amp; Die Casting specializes in manufacturing high-quality aluminium alloy castings and precision-machined components,
+              catering to the motor, pump, home appliance and automotive industries throughout South India.
             </p>
           </Reveal>
         </div>
@@ -96,13 +96,20 @@ export function About() {
           <div>
             <Reveal>
               <p className="leading-relaxed text-text-muted">
-                Founded in {site.founded} to meet the region&apos;s demand for dependable, high-quality castings, the company has grown into a complete
-                casting facility: in-house melting, two Technocrats high pressure die-casting cells, gravity die casting and sand casting, a tool room
-                for PDC and GDC dies, and a machining section — all under one roof.
+                Since its establishment in {site.founded}, Kaja Precisions &amp; Die Casting has continuously expanded its capabilities in aluminium
+                foundry operations and precision component manufacturing.
               </p>
               <p className="mt-4 leading-relaxed text-text-muted">
-                That integration lets us control quality, cost and lead time from the first die design to the last inspected part, and deliver
-                components ready for assembly.
+                Our facility integrates aluminium melting, high pressure die casting (HPDC), gravity die casting (GDC), sand mould casting, in-house
+                tool engineering, die manufacturing and precision machining under a unified production system.
+              </p>
+              <p className="mt-4 leading-relaxed text-text-muted">
+                Equipped with two HPDC machines and dedicated tooling and machining infrastructure, we maintain greater control over process
+                parameters, production efficiency, dimensional accuracy and product quality.
+              </p>
+              <p className="mt-4 leading-relaxed text-text-muted">
+                Our end-to-end manufacturing approach supports every stage, from tooling conception and development to casting, secondary machining
+                and final inspection, delivering components that are ready for direct assembly.
               </p>
             </Reveal>
 

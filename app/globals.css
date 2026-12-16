@@ -82,6 +82,11 @@ body {
   letter-spacing: -0.035em;
   line-height: 0.95;
 }
+/* Section headings set in caps. */
+h1.display,
+h2.display {
+  text-transform: uppercase;
+}
 @utility mono {
   font-family: var(--font-jetbrains), ui-monospace, monospace;
   font-size: 0.72rem;
