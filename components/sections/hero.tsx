@@ -66,10 +66,14 @@ export function Hero() {
             </span>
           </h1>
 
-          <p className="enter mt-8 max-w-2xl text-base leading-relaxed text-on-dark-muted sm:text-lg" style={d(0.45)}>
-            High pressure die-cast, gravity die-cast and sand-cast components, built on our own tooling and machined in-house — from the first die design
-            to the last inspected part.
-          </p>
+          <div className="enter mt-8 max-w-2xl" style={d(0.45)}>
+            <p className="text-sm font-bold uppercase tracking-[0.08em] text-white sm:text-base">End-to-end aluminium casting solutions</p>
+            <p className="mt-3 text-base leading-relaxed text-on-dark-muted sm:text-lg">
+              High-pressure die casting, gravity die casting and sand casting, integrated with in-house tooling design, tool development, precision
+              machining and comprehensive quality inspection.
+            </p>
+            <p className="mono mt-4 text-molten-2">Engineered with precision. Manufactured with confidence.</p>
+          </div>
 
           <div className="enter mt-10 flex flex-wrap items-center gap-3" style={d(0.6)}>
             <Magnetic strength={0.25}>
